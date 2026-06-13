@@ -1,0 +1,27 @@
+Smart Home Energy Monitoring - Summary Report
+Generated: 2026-06-09 17:05:42
+
+Metric,Value,Unit
+Total Readings,15,count
+Average Power,6215.45,W
+Peak Power,6998.80,W
+Minimum Power,5313.40,W
+
+--- Detailed Readings ---
+
+reading_id,timestamp,voltage,current,power,energy,cumulative_energy,cost,cumulative_cost,alert_status,alert_message,active_appliances,mode
+1,2026-06-09 17:05:13,223.76,28.8672,6459.32,0.003589,0.003589,0.03,0.03,CRITICAL,🔴 CRITICAL OVERLOAD! Power consumption is 6459W (Limit: 3500W). Risk of circuit damage! Disconnect heavy appliances immediately.,"['Air Conditioner (1.5T)', 'Water Heater (Geyser)', 'Electric Iron', 'Microwave Oven', 'Washing Machine']",Overload Condition
+2,2026-06-09 17:05:15,231.14,30.2795,6998.8,0.003888,0.007477,0.03,0.06,CRITICAL,🔴 CRITICAL OVERLOAD! Power consumption is 6999W (Limit: 3500W). Risk of circuit damage! Disconnect heavy appliances immediately.,"['Air Conditioner (1.5T)', 'Water Heater (Geyser)', 'Electric Iron', 'Microwave Oven', 'Washing Machine']",Overload Condition
+3,2026-06-09 17:05:17,229.49,28.7562,6599.26,0.003666,0.011143,0.03,0.09,CRITICAL,🔴 CRITICAL OVERLOAD! Power consumption is 6599W (Limit: 3500W). Risk of circuit damage! Disconnect heavy appliances immediately.,"['Air Conditioner (1.5T)', 'Water Heater (Geyser)', 'Electric Iron', 'Microwave Oven', 'Washing Machine']",Overload Condition
+4,2026-06-09 17:05:19,228.6,28.8319,6590.97,0.003662,0.014805,0.03,0.12,CRITICAL,🔴 CRITICAL OVERLOAD! Power consumption is 6591W (Limit: 3500W). Risk of circuit damage! Disconnect heavy appliances immediately.,"['Air Conditioner (1.5T)', 'Water Heater (Geyser)', 'Electric Iron', 'Microwave Oven', 'Washing Machine']",Overload Condition
+5,2026-06-09 17:05:21,231.08,25.4,5869.43,0.003261,0.018066,0.03,0.15,CRITICAL,🔴 CRITICAL OVERLOAD! Power consumption is 5869W (Limit: 3500W). Risk of circuit damage! Disconnect heavy appliances immediately.,"['Air Conditioner (1.5T)', 'Water Heater (Geyser)', 'Electric Iron', 'Microwave Oven', 'Washing Machine']",Overload Condition
+6,2026-06-09 17:05:23,237.71,23.9992,5704.85,0.003169,0.021235,0.03,0.18,CRITICAL,🔴 CRITICAL OVERLOAD! Power consumption is 5705W (Limit: 3500W). Risk of circuit damage! Disconnect heavy appliances immediately.,"['Air Conditioner (1.5T)', 'Water Heater (Geyser)', 'Electric Iron', 'Microwave Oven', 'Washing Machine']",Overload Condition
+7,2026-06-09 17:05:25,223.63,29.4862,6594.0,0.003663,0.024898,0.03,0.21,CRITICAL,🔴 CRITICAL OVERLOAD! Power consumption is 6594W (Limit: 3500W). Risk of circuit damage! Disconnect heavy appliances immediately.,"['Air Conditioner (1.5T)', 'Water Heater (Geyser)', 'Electric Iron', 'Microwave Oven', 'Washing Machine']",Overload Condition
+8,2026-06-09 17:05:27,235.95,26.1922,6180.05,0.003433,0.028331,0.03,0.24,CRITICAL,🔴 CRITICAL OVERLOAD! Power consumption is 6180W (Limit: 3500W). Risk of circuit damage! Disconnect heavy appliances immediately.,"['Air Conditioner (1.5T)', 'Water Heater (Geyser)', 'Electric Iron', 'Microwave Oven', 'Washing Machine']",Overload Condition
+9,2026-06-09 17:05:29,230.07,26.9024,6189.44,0.003439,0.03177,0.03,0.27,CRITICAL,🔴 CRITICAL OVERLOAD! Power consumption is 6189W (Limit: 3500W). Risk of circuit damage! Disconnect heavy appliances immediately.,"['Air Conditioner (1.5T)', 'Water Heater (Geyser)', 'Electric Iron', 'Microwave Oven', 'Washing Machine']",Overload Condition
+10,2026-06-09 17:05:31,238.34,27.8628,6640.82,0.003689,0.035459,0.03,0.3,CRITICAL,🔴 CRITICAL OVERLOAD! Power consumption is 6641W (Limit: 3500W). Risk of circuit damage! Disconnect heavy appliances immediately.,"['Air Conditioner (1.5T)', 'Water Heater (Geyser)', 'Electric Iron', 'Microwave Oven', 'Washing Machine']",Overload Condition
+11,2026-06-09 17:05:33,229.88,24.8729,5717.78,0.003177,0.038636,0.03,0.33,CRITICAL,🔴 CRITICAL OVERLOAD! Power consumption is 5718W (Limit: 3500W). Risk of circuit damage! Disconnect heavy appliances immediately.,"['Air Conditioner (1.5T)', 'Water Heater (Geyser)', 'Electric Iron', 'Microwave Oven', 'Washing Machine']",Overload Condition
+12,2026-06-09 17:05:35,214.27,29.1141,6238.28,0.003466,0.042102,0.03,0.36,CRITICAL,🔴 CRITICAL OVERLOAD! Power consumption is 6238W (Limit: 3500W). Risk of circuit damage! Disconnect heavy appliances immediately.,"['Air Conditioner (1.5T)', 'Water Heater (Geyser)', 'Electric Iron', 'Microwave Oven', 'Washing Machine']",Overload Condition
+13,2026-06-09 17:05:37,228.3,26.136,5966.85,0.003315,0.045417,0.03,0.39,CRITICAL,🔴 CRITICAL OVERLOAD! Power consumption is 5967W (Limit: 3500W). Risk of circuit damage! Disconnect heavy appliances immediately.,"['Air Conditioner (1.5T)', 'Water Heater (Geyser)', 'Electric Iron', 'Microwave Oven', 'Washing Machine']",Overload Condition
+14,2026-06-09 17:05:39,212.95,28.9666,6168.44,0.003427,0.048844,0.03,0.42,CRITICAL,🔴 CRITICAL OVERLOAD! Power consumption is 6168W (Limit: 3500W). Risk of circuit damage! Disconnect heavy appliances immediately.,"['Air Conditioner (1.5T)', 'Water Heater (Geyser)', 'Electric Iron', 'Microwave Oven', 'Washing Machine']",Overload Condition
+15,2026-06-09 17:05:41,229.28,23.1743,5313.4,0.002952,0.051796,0.02,0.44,CRITICAL,🔴 CRITICAL OVERLOAD! Power consumption is 5313W (Limit: 3500W). Risk of circuit damage! Disconnect heavy appliances immediately.,"['Air Conditioner (1.5T)', 'Water Heater (Geyser)', 'Electric Iron', 'Microwave Oven', 'Washing Machine']",Overload Condition

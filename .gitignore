@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Data (keep sample, ignore generated)
+data/*.json
+!data/.gitkeep
+
+# Outputs (generated reports)
+outputs/*.pdf
+!outputs/.gitkeep
+
+# Arduino build
+arduino_code/energy_monitor/build/
+
+# Environment variables
+.env

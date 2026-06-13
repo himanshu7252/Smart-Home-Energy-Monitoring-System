@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Smart Home Energy Monitoring System - Real-time dashboard for monitoring electricity consumption, costs, and alerts">
+    <title>⚡ Smart Home Energy Monitor — Dashboard</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+
+    <!-- Dashboard Styles -->
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <!-- ============================================================ -->
+    <!-- HEADER                                                        -->
+    <!-- ============================================================ -->
+    <header class="dashboard-header" id="header">
+        <div class="header-left">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <div class="logo-text">
+                    <h1>Energy Monitor</h1>
+                    <span class="logo-subtitle">Smart Home System v1.0</span>
+                </div>
+            </div>
+        </div>
+        <div class="header-center">
+            <div class="status-badge" id="system-status">
+                <span class="status-dot"></span>
+                <span class="status-text">Connecting...</span>
+            </div>
+        </div>
+        <div class="header-right">
+            <div class="header-meta">
+                <span id="mode-display" class="mode-badge">—</span>
+                <span id="clock" class="clock">--:--:--</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============================================================ -->
+    <!-- ALERT BANNER (hidden by default)                              -->
+    <!-- ============================================================ -->
+    <div class="alert-banner" id="alert-banner" style="display: none;">
+        <div class="alert-content">
+            <span class="alert-icon" id="alert-icon">⚠️</span>
+            <span class="alert-text" id="alert-text">—</span>
+        </div>
+        <button class="alert-dismiss" id="alert-dismiss" title="Dismiss">✕</button>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- MAIN DASHBOARD GRID                                           -->
+    <!-- ============================================================ -->
+    <main class="dashboard-grid">
+
+        <!-- ---- ROW 1: Live Gauges ---- -->
+        <section class="card gauge-card" id="gauge-voltage">
+            <div class="card-header">
+                <span class="card-icon">🔌</span>
+                <span class="card-title">Voltage</span>
+            </div>
+            <div class="gauge-container">
+                <div class="gauge-ring">
+                    <svg viewBox="0 0 120 120" class="gauge-svg">
+                        <circle class="gauge-bg" cx="60" cy="60" r="50" />
+                        <circle class="gauge-fill gauge-fill-voltage" cx="60" cy="60" r="50"
+                                id="gauge-ring-voltage" />
+                    </svg>
+                    <div class="gauge-value">
+                        <span class="gauge-number" id="value-voltage">0</span>
+                        <span class="gauge-unit">V</span>
+                    </div>
+                </div>
+            </div>
+            <div class="gauge-range">
+                <span>200V</span><span>230V</span><span>260V</span>
+            </div>
+        </section>
+
+        <section class="card gauge-card" id="gauge-current">
+            <div class="card-header">
+                <span class="card-icon">⚡</span>
+                <span class="card-title">Current</span>
+            </div>
+            <div class="gauge-container">
+                <div class="gauge-ring">
+                    <svg viewBox="0 0 120 120" class="gauge-svg">
+                        <circle class="gauge-bg" cx="60" cy="60" r="50" />
+                        <circle class="gauge-fill gauge-fill-current" cx="60" cy="60" r="50"
+                                id="gauge-ring-current" />
+                    </svg>
+                    <div class="gauge-value">
+                        <span class="gauge-number" id="value-current">0</span>
+                        <span class="gauge-unit">A</span>
+                    </div>
+                </div>
+            </div>
+            <div class="gauge-range">
+                <span>0A</span><span>15A</span><span>30A</span>
+            </div>
+        </section>
+
+        <section class="card gauge-card" id="gauge-power">
+            <div class="card-header">
+                <span class="card-icon">💡</span>
+                <span class="card-title">Power</span>
+            </div>
+            <div class="gauge-container">
+                <div class="gauge-ring">
+                    <svg viewBox="0 0 120 120" class="gauge-svg">
+                        <circle class="gauge-bg" cx="60" cy="60" r="50" />
+                        <circle class="gauge-fill gauge-fill-power" cx="60" cy="60" r="50"
+                                id="gauge-ring-power" />
+                    </svg>
+                    <div class="gauge-value">
+                        <span class="gauge-number" id="value-power">0</span>
+                        <span class="gauge-unit">W</span>
+                    </div>
+                </div>
+            </div>
+            <div class="gauge-range">
+                <span>0W</span><span>2kW</span><span>4kW</span>
+            </div>
+        </section>
+
+        <section class="card gauge-card" id="gauge-energy">
+            <div class="card-header">
+                <span class="card-icon">🔋</span>
+                <span class="card-title">Energy</span>
+            </div>
+            <div class="gauge-container">
+                <div class="gauge-ring">
+                    <svg viewBox="0 0 120 120" class="gauge-svg">
+                        <circle class="gauge-bg" cx="60" cy="60" r="50" />
+                        <circle class="gauge-fill gauge-fill-energy" cx="60" cy="60" r="50"
+                                id="gauge-ring-energy" />
+                    </svg>
+                    <div class="gauge-value">
+                        <span class="gauge-number" id="value-energy">0</span>
+                        <span class="gauge-unit">kWh</span>
+                    </div>
+                </div>
+            </div>
+            <div class="gauge-range">
+                <span>0</span><span>7.5</span><span>15kWh</span>
+            </div>
+        </section>
+
+        <!-- ---- ROW 2: Summary Cards ---- -->
+        <section class="card summary-card" id="card-cost">
+            <div class="summary-icon cost-icon">💰</div>
+            <div class="summary-info">
+                <span class="summary-label">Total Cost</span>
+                <span class="summary-value" id="value-cost">₹0.00</span>
+            </div>
+        </section>
+
+        <section class="card summary-card" id="card-monthly">
+            <div class="summary-icon monthly-icon">📅</div>
+            <div class="summary-info">
+                <span class="summary-label">Monthly Estimate</span>
+                <span class="summary-value" id="value-monthly">₹0.00</span>
+            </div>
+        </section>
+
+        <section class="card summary-card" id="card-peak">
+            <div class="summary-icon peak-icon">📈</div>
+            <div class="summary-info">
+                <span class="summary-label">Peak Power</span>
+                <span class="summary-value" id="value-peak">0 W</span>
+            </div>
+        </section>
+
+        <section class="card summary-card" id="card-readings">
+            <div class="summary-icon readings-icon">📊</div>
+            <div class="summary-info">
+                <span class="summary-label">Total Readings</span>
+                <span class="summary-value" id="value-readings">0</span>
+            </div>
+        </section>
+
+        <!-- ---- ROW 3: Charts ---- -->
+        <section class="card chart-card chart-wide" id="chart-power-section">
+            <div class="card-header">
+                <span class="card-icon">📈</span>
+                <span class="card-title">Power Consumption (Real-Time)</span>
+            </div>
+            <div class="chart-container">
+                <canvas id="chart-power"></canvas>
+            </div>
+        </section>
+
+        <section class="card chart-card chart-narrow" id="chart-energy-section">
+            <div class="card-header">
+                <span class="card-icon">🔋</span>
+                <span class="card-title">Energy & Cost</span>
+            </div>
+            <div class="chart-container">
+                <canvas id="chart-energy"></canvas>
+            </div>
+        </section>
+
+        <!-- ---- ROW 4: Appliances & Alerts ---- -->
+        <section class="card appliance-card" id="appliance-section">
+            <div class="card-header">
+                <span class="card-icon">🏠</span>
+                <span class="card-title">Active Appliances</span>
+            </div>
+            <div class="appliance-list" id="appliance-list">
+                <div class="appliance-placeholder">Waiting for data...</div>
+            </div>
+        </section>
+
+        <section class="card alert-card" id="alert-section">
+            <div class="card-header">
+                <span class="card-icon">🔔</span>
+                <span class="card-title">Alert Log</span>
+            </div>
+            <div class="alert-summary" id="alert-summary">
+                <div class="alert-stat">
+                    <span class="alert-stat-count" id="alert-critical-count">0</span>
+                    <span class="alert-stat-label">Critical</span>
+                </div>
+                <div class="alert-stat">
+                    <span class="alert-stat-count" id="alert-warning-count">0</span>
+                    <span class="alert-stat-label">Warnings</span>
+                </div>
+                <div class="alert-stat">
+                    <span class="alert-stat-count" id="alert-normal-count">0</span>
+                    <span class="alert-stat-label">Normal</span>
+                </div>
+            </div>
+            <div class="alert-log" id="alert-log">
+                <div class="alert-log-placeholder">No alerts yet</div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============================================================ -->
+    <!-- FOOTER                                                        -->
+    <!-- ============================================================ -->
+    <footer class="dashboard-footer">
+        <span>Smart Home Energy Monitoring System — IoT Project</span>
+        <span class="footer-dot">•</span>
+        <span>Powered by ESP32 + Python</span>
+    </footer>
+
+    <!-- Dashboard Logic -->
+    <script src="/app.js"></script>
+</body>
+</html>

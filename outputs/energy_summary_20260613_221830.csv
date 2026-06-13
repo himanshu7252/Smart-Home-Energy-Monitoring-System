@@ -1,0 +1,32 @@
+Smart Home Energy Monitoring - Summary Report
+Generated: 2026-06-13 22:18:30
+
+Metric,Value,Unit
+Total Readings,20,count
+Average Power,379.46,W
+Peak Power,409.22,W
+Minimum Power,347.40,W
+
+--- Detailed Readings ---
+
+reading_id,timestamp,voltage,current,power,energy,cumulative_energy,cost,cumulative_cost,alert_status,alert_message,active_appliances,mode
+1,2026-06-13 22:17:47,213.11,1.7297,368.62,0.000205,0.000205,0.0,0.0,NORMAL,✅ Normal operation. Power: 369W,"['LED Lights (5 bulbs)', 'Ceiling Fan', 'Television (LED 42"")', 'Refrigerator']",Normal Usage
+2,2026-06-13 22:17:49,235.12,1.6842,395.99,0.00022,0.000425,0.0,0.0,NORMAL,✅ Normal operation. Power: 396W,"['LED Lights (5 bulbs)', 'Ceiling Fan', 'Television (LED 42"")', 'Refrigerator']",Normal Usage
+3,2026-06-13 22:17:51,239.82,1.5972,383.04,0.000213,0.000638,0.0,0.0,NORMAL,✅ Normal operation. Power: 383W,"['LED Lights (5 bulbs)', 'Ceiling Fan', 'Television (LED 42"")', 'Refrigerator']",Normal Usage
+4,2026-06-13 22:17:53,226.02,1.6192,365.97,0.000203,0.000841,0.0,0.0,NORMAL,✅ Normal operation. Power: 366W,"['LED Lights (5 bulbs)', 'Ceiling Fan', 'Television (LED 42"")', 'Refrigerator']",Normal Usage
+5,2026-06-13 22:17:55,222.88,1.5587,347.4,0.000193,0.001034,0.0,0.0,NORMAL,✅ Normal operation. Power: 347W,"['LED Lights (5 bulbs)', 'Ceiling Fan', 'Television (LED 42"")', 'Refrigerator']",Normal Usage
+6,2026-06-13 22:17:57,246.1,1.4576,358.72,0.000199,0.001233,0.0,0.0,NORMAL,✅ Normal operation. Power: 359W,"['LED Lights (5 bulbs)', 'Ceiling Fan', 'Television (LED 42"")', 'Refrigerator']",Normal Usage
+7,2026-06-13 22:17:59,244.99,1.58,387.08,0.000215,0.001448,0.0,0.0,NORMAL,✅ Normal operation. Power: 387W,"['LED Lights (5 bulbs)', 'Ceiling Fan', 'Television (LED 42"")', 'Refrigerator']",Normal Usage
+8,2026-06-13 22:18:01,221.22,1.8163,401.8,0.000223,0.001671,0.0,0.0,NORMAL,✅ Normal operation. Power: 402W,"['LED Lights (5 bulbs)', 'Ceiling Fan', 'Television (LED 42"")', 'Refrigerator']",Normal Usage
+9,2026-06-13 22:18:03,215.79,1.7267,372.6,0.000207,0.001878,0.0,0.0,NORMAL,✅ Normal operation. Power: 373W,"['LED Lights (5 bulbs)', 'Ceiling Fan', 'Television (LED 42"")', 'Refrigerator']",Normal Usage
+10,2026-06-13 22:18:05,236.3,1.7318,409.22,0.000227,0.002105,0.0,0.0,NORMAL,✅ Normal operation. Power: 409W,"['LED Lights (5 bulbs)', 'Ceiling Fan', 'Television (LED 42"")', 'Refrigerator']",Normal Usage
+11,2026-06-13 22:18:07,234.65,1.7038,399.8,0.000222,0.002327,0.0,0.0,NORMAL,✅ Normal operation. Power: 400W,"['LED Lights (5 bulbs)', 'Ceiling Fan', 'Television (LED 42"")', 'Refrigerator']",Normal Usage
+12,2026-06-13 22:18:09,221.83,1.7912,397.34,0.000221,0.002548,0.0,0.0,NORMAL,✅ Normal operation. Power: 397W,"['LED Lights (5 bulbs)', 'Ceiling Fan', 'Television (LED 42"")', 'Refrigerator']",Normal Usage
+13,2026-06-13 22:18:11,225.48,1.5834,357.03,0.000198,0.002746,0.0,0.0,NORMAL,✅ Normal operation. Power: 357W,"['LED Lights (5 bulbs)', 'Ceiling Fan', 'Television (LED 42"")', 'Refrigerator']",Normal Usage
+14,2026-06-13 22:18:14,226.07,1.6464,372.2,0.000207,0.002953,0.0,0.0,NORMAL,✅ Normal operation. Power: 372W,"['LED Lights (5 bulbs)', 'Ceiling Fan', 'Television (LED 42"")', 'Refrigerator']",Normal Usage
+15,2026-06-13 22:18:16,234.35,1.6125,377.89,0.00021,0.003163,0.0,0.0,NORMAL,✅ Normal operation. Power: 378W,"['LED Lights (5 bulbs)', 'Ceiling Fan', 'Television (LED 42"")', 'Refrigerator']",Normal Usage
+16,2026-06-13 22:18:18,231.53,1.6326,378.0,0.00021,0.003373,0.0,0.0,NORMAL,✅ Normal operation. Power: 378W,"['LED Lights (5 bulbs)', 'Ceiling Fan', 'Television (LED 42"")', 'Refrigerator']",Normal Usage
+17,2026-06-13 22:18:20,235.06,1.6588,389.92,0.000217,0.00359,0.0,0.0,NORMAL,✅ Normal operation. Power: 390W,"['LED Lights (5 bulbs)', 'Ceiling Fan', 'Television (LED 42"")', 'Refrigerator']",Normal Usage
+18,2026-06-13 22:18:22,227.35,1.5776,358.67,0.000199,0.003789,0.0,0.0,NORMAL,✅ Normal operation. Power: 359W,"['LED Lights (5 bulbs)', 'Ceiling Fan', 'Television (LED 42"")', 'Refrigerator']",Normal Usage
+19,2026-06-13 22:18:24,221.91,1.8074,401.08,0.000223,0.004012,0.0,0.0,NORMAL,✅ Normal operation. Power: 401W,"['LED Lights (5 bulbs)', 'Ceiling Fan', 'Television (LED 42"")', 'Refrigerator']",Normal Usage
+20,2026-06-13 22:18:26,229.43,1.5988,366.81,0.000204,0.004216,0.0,0.0,NORMAL,✅ Normal operation. Power: 367W,"['LED Lights (5 bulbs)', 'Ceiling Fan', 'Television (LED 42"")', 'Refrigerator']",Normal Usage
